@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prestij Berber | Osmaniye Merkez Berber & Bakım</title>
+  <meta name="description" content="Osmaniye Merkez'de modern erkek bakım hizmeti. Saç kesimi, sakal tasarımı ve profesyonel bakım için hemen bize ulaşın.">
+  <meta name="keywords" content="berber, osmaniye merkez berber, saç kesimi, sakal tasarımı, erkek bakım salonu">
+  <meta name="author" content="Prestij Berber">
+  <meta name="theme-color" content="#0f172a">
+  <meta property="og:title" content="Prestij Berber | Osmaniye Merkez Berber & Bakım">
+  <meta property="og:description" content="Müşteriler sizi internetten bulsun. Mobil uyumlu, hızlı ve profesyonel işletme tanıtım sayfası.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f8fafc;
+      --bg-soft: #eef7f1;
+      --surface: rgba(255, 255, 255, 0.88);
+      --surface-strong: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --line: rgba(15, 23, 42, 0.08);
+      --primary: #0f172a;
+      --accent: #22c55e;
+      --accent-strong: #16a34a;
+      --accent-soft: rgba(34, 197, 94, 0.12);
+      --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.12);
+      --shadow-md: 0 16px 36px rgba(15, 23, 42, 0.08);
+      --shadow-sm: 0 8px 22px rgba(15, 23, 42, 0.06);
+      --radius-xl: 30px;
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --container: min(1140px, calc(100% - 28px));
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --bg: #020617;
+        --bg-soft: #07111f;
+        --surface: rgba(15, 23, 42, 0.84);
+        --surface-strong: rgba(15, 23, 42, 0.96);
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --line: rgba(148, 163, 184, 0.14);
+        --shadow-lg: 0 28px 80px rgba(2, 6, 23, 0.42);
+        --shadow-md: 0 18px 44px rgba(2, 6, 23, 0.34);
+        --shadow-sm: 0 10px 26px rgba(2, 6, 23, 0.24);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      font-family: "Poppins", sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at top left, rgba(34, 197, 94, 0.12), transparent 30%),
+        radial-gradient(circle at 85% 12%, rgba(15, 23, 42, 0.07), transparent 20%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      border: 0;
+    }
+
+    .container {
+      width: var(--container);
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 74px 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--accent-strong);
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-sm);
+      backdrop-filter: blur(12px);
+    }
+
+    .section-title {
+      margin: 16px 0 12px;
+      font-size: clamp(1.95rem, 6vw, 3.4rem);
+      line-height: 1.06;
+      letter-spacing: -0.04em;
+    }
+
+    .section-copy {
+      margin: 0 0 30px;
+      color: var(--muted);
+      max-width: 700px;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      padding: 14px 0;
+      backdrop-filter: blur(16px);
+      background: rgba(248, 250, 252, 0.72);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .site-header {
+        background: rgba(2, 6, 23, 0.72);
+      }
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--primary), #1e293b);
+      box-shadow: var(--shadow-md);
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 18px;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 56px;
+      padding: 16px 22px;
+      border-radius: 18px;
+      border: 0;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 700;
+      transition: transform 0.24s ease, box-shadow 0.24s ease, background 0.24s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+      box-shadow: 0 18px 38px rgba(34, 197, 94, 0.24);
+    }
+
+    .btn-secondary {
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero {
+      position: relative;
+      padding: 36px 0 72px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .hero-copy h1 {
+      margin: 16px 0 14px;
+      font-size: clamp(2.5rem, 9vw, 5.2rem);
+      line-height: 0.96;
+      letter-spacing: -0.06em;
+    }
+
+    .hero-copy p {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.7vw, 1.12rem);
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .hero-stat,
+    .service-card,
+    .gallery-card,
+    .review-card,
+    .contact-card,
+    .map-card,
+    .cta-card,
+    .visual-card,
+    .floating-note,
+    .feature-mini {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-md);
+      backdrop-filter: blur(12px);
+    }
+
+    .hero-stat {
+      padding: 16px;
+      border-radius: 20px;
+    }
+
+    .hero-stat strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1.2rem;
+      line-height: 1;
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 460px;
+    }
+
+    .visual-card {
+      position: relative;
+      min-height: 460px;
+      padding: 18px;
+      border-radius: 32px;
+      overflow: hidden;
+      background:
+        linear-gradient(155deg, rgba(34, 197, 94, 0.16), rgba(255, 255, 255, 0)),
+        var(--surface-strong);
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(6px);
+      animation: float 10s ease-in-out infinite;
+    }
+
+    .orb.one {
+      width: 180px;
+      height: 180px;
+      top: -20px;
+      right: -12px;
+      background: rgba(34, 197, 94, 0.26);
+    }
+
+    .orb.two {
+      width: 120px;
+      height: 120px;
+      left: -16px;
+      bottom: 70px;
+      background: rgba(15, 23, 42, 0.12);
+      animation-delay: -3s;
+    }
+
+    .mockup {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 16px;
+    }
+
+    .screen {
+      border-radius: 28px;
+      overflow: hidden;
+      background: linear-gradient(145deg, #0f172a, #1e293b);
+      min-height: 320px;
+      padding: 22px;
+      color: #ffffff;
+    }
+
+    .screen-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .screen-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .screen h3 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+      line-height: 1.1;
+    }
+
+    .screen p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.74);
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .feature-mini {
+      padding: 16px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.12);
+      box-shadow: none;
+    }
+
+    .feature-mini strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 1rem;
+    }
+
+    .floating-note {
+      position: absolute;
+      right: 18px;
+      bottom: 18px;
+      width: min(250px, calc(100% - 36px));
+      padding: 16px;
+      border-radius: 22px;
+    }
+
+    .floating-note strong {
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .cards-3,
+    .gallery-grid,
+    .review-grid,
+    .info-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .service-card,
+    .review-card,
+    .contact-card,
+    .map-card,
+    .cta-card {
+      border-radius: 24px;
+      padding: 22px;
+    }
+
+    .service-icon,
+    .info-icon {
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      margin-bottom: 16px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+    }
+
+    .service-card h3,
+    .gallery-card h3,
+    .review-card h3,
+    .contact-card h3,
+    .map-card h3,
+    .cta-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.16rem;
+      letter-spacing: -0.03em;
+    }
+
+    .service-card p,
+    .gallery-card p,
+    .review-card p,
+    .contact-card p,
+    .map-card p,
+    .cta-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .gallery-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-card {
+      position: relative;
+      min-height: 180px;
+      border-radius: 24px;
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .gallery-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.06), rgba(15, 23, 42, 0.7));
+    }
+
+    .gallery-label {
+      position: absolute;
+      inset: auto 16px 16px 16px;
+      z-index: 1;
+      color: #ffffff;
+    }
+
+    .gallery-label span {
+      display: inline-flex;
+      width: fit-content;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(8px);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: #fbbf24;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--primary), var(--accent-strong));
+    }
+
+    .map-frame {
+      margin-top: 18px;
+      border-radius: 24px;
+      overflow: hidden;
+      min-height: 320px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .map-frame iframe {
+      min-height: 320px;
+      filter: grayscale(0.12) contrast(1.03);
+    }
+
+    .cta-card {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-card::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      right: -80px;
+      bottom: -90px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(34, 197, 94, 0.24) 0%, transparent 68%);
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .contact-row {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .contact-row strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .footer {
+      padding: 38px 0 110px;
+      border-top: 1px solid var(--line);
+    }
+
+    .footer-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      color: var(--muted);
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 16px;
+      bottom: 92px;
+      z-index: 50;
+      width: 60px;
+      height: 60px;
+      display: grid;
+      place-items: center;
+      border-radius: 20px;
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+      box-shadow: 0 18px 40px rgba(34, 197, 94, 0.3);
+    }
+
+    .sticky-actions {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: 14px;
+      z-index: 49;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 10px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid var(--line);
+      backdrop-filter: blur(16px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .sticky-actions {
+        background: rgba(15, 23, 42, 0.88);
+      }
+    }
+
+    .sticky-actions .btn {
+      width: 100%;
+      min-height: 54px;
+      padding: 14px 16px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(18px);
+      }
+    }
+
+    @media (min-width: 768px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .hero {
+        padding-top: 54px;
+      }
+
+      .hero-grid,
+      .info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .cards-3,
+      .review-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .sticky-actions {
+        width: min(520px, calc(100% - 24px));
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.05fr) minmax(430px, 0.95fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#anasayfa" aria-label="Prestij Berber ana sayfa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M4 15L10 9L14 13L20 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M20 11V7H16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>Prestij Berber</span>
+      </a>
+      <nav class="nav-links" aria-label="Bölümler">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#yorumlar">Yorumlar</a>
+        <a href="#konum">Konum</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <a class="btn btn-secondary" href="#iletisim">Randevu Al</a>
+    </div>
+  </header>
+
+  <main id="anasayfa">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Osmaniye Merkez'de modern erkek bakım deneyimi</span>
+          <h1>İşinizi büyütmek artık çok kolay</h1>
+          <p>Müşteriler sizi internetten bulsun. Prestij Berber olarak saç kesimi, sakal tasarımı ve bakım hizmetlerini güven veren bir sunumla öne çıkarıyoruz.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary js-whatsapp" href="#" target="_blank" rel="noreferrer">WhatsApp'tan Yaz</a>
+            <a class="btn btn-secondary js-phone" href="#">Hemen Ara</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>7 Gün</strong>
+              <span>Randevu ve bilgi için hızlı dönüş</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Modern</strong>
+              <span>Temiz, premium ve güven veren görünüm</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Merkezi</strong>
+              <span>Osmaniye Merkez'de kolay ulaşım</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Memnuniyet</strong>
+              <span>Yüksek müşteri deneyimi odaklı hizmet</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="visual-card">
+            <div class="orb one"></div>
+            <div class="orb two"></div>
+            <div class="mockup">
+              <div class="screen">
+                <div class="screen-top">
+                  <strong>Prestij Berber</strong>
+                  <span class="screen-badge">Açık • Osmaniye Merkez</span>
+                </div>
+                <h3>Tarzınızı güçlendiren profesyonel bakım</h3>
+                <p>Klasik ve modern kesimler, sakal düzenleme ve bakımlı görünüm için hızlı randevu imkanı.</p>
+                <div class="feature-grid">
+                  <div class="feature-mini">
+                    <strong>Saç Kesimi</strong>
+                    <span>Özenli ve net dokunuşlar</span>
+                  </div>
+                  <div class="feature-mini">
+                    <strong>Sakal Tasarımı</strong>
+                    <span>Yüz tipine uygun şekillendirme</span>
+                  </div>
+                  <div class="feature-mini">
+                    <strong>Bakım</strong>
+                    <span>Temiz ve ferah salon deneyimi</span>
+                  </div>
+                  <div class="feature-mini">
+                    <strong>Kolay Ulaşım</strong>
+                    <span>Harita ve iletişim tek ekranda</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="floating-note">
+                <strong>İlk izlenimde güven veren yapı</strong>
+                <p>Mobilde büyük butonlar, net başlıklar ve hızlı iletişim akışıyla müşteri kaybetmezsiniz.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="hizmetler">
+      <div class="container">
+        <span class="eyebrow reveal">Hizmetler</span>
+        <h2 class="section-title reveal">Daha fazla arama, daha fazla mesaj, daha fazla randevu</h2>
+        <p class="section-copy reveal">Küçük işletmeler için hazırlanan bu yapı ziyaretçiyi doğrudan aksiyona götürür. Özellikle mobil kullanıcılar için rahat, hızlı ve güvenilir bir deneyim sunar.</p>
+        <div class="cards-3">
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12H19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Hızlı Hizmet</h3>
+            <p>Ziyaretçi birkaç saniyede bilgi alır, tek dokunuşla arar veya WhatsApp üzerinden iletişime geçer.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3V21" stroke="currentColor" stroke-width="2"/>
+                <path d="M7 8L12 3L17 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Uygun Fiyat</h3>
+            <p>Tek sayfa yapısıyla net sunum sağlar, düşük karmaşıklıkla güçlü bir dijital vitrin oluşturur.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Müşteri Memnuniyeti</h3>
+            <p>Yorumlar, görseller ve konum alanı sayesinde işletme daha ciddi, daha düzenli ve daha güvenilir görünür.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeri">
+      <div class="container">
+        <span class="eyebrow reveal">Galeri</span>
+        <h2 class="section-title reveal">Salonunuzu güçlü gösteren vitrin alanı</h2>
+        <p class="section-copy reveal">Aşağıdaki görseller örnek kullanım içindir. İsterseniz işletmenize ait gerçek fotoğraflarla kolayca değiştirilebilir.</p>
+        <div class="gallery-grid">
+          <article class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=80" alt="Berber koltuğu ve modern salon görünümü" loading="lazy">
+            <div class="gallery-label">
+              <span>Salon</span>
+              <h3>Modern ve temiz iç mekan</h3>
+            </div>
+          </article>
+          <article class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=900&q=80" alt="Saç kesimi sırasında profesyonel berber" loading="lazy">
+            <div class="gallery-label">
+              <span>Hizmet</span>
+              <h3>Özenli saç kesimi</h3>
+            </div>
+          </article>
+          <article class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1503951458645-643d53bfd90f?auto=format&fit=crop&w=900&q=80" alt="Sakal düzenleme ve bakım uygulaması" loading="lazy">
+            <div class="gallery-label">
+              <span>Bakım</span>
+              <h3>Sakal tasarımı ve detay</h3>
+            </div>
+          </article>
+          <article class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80" alt="Berber ekipmanları ve profesyonel hazırlık alanı" loading="lazy">
+            <div class="gallery-label">
+              <span>Ekipman</span>
+              <h3>Profesyonel çalışma alanı</h3>
+            </div>
+          </article>
+          <article class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=80" alt="Müşteri memnuniyetini gösteren bakım sonrası görünüm" loading="lazy">
+            <div class="gallery-label">
+              <span>Sonuç</span>
+              <h3>Bakımlı ve net görünüm</h3>
+            </div>
+          </article>
+          <article class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80" alt="Bekleme alanı ve konforlu salon detayı" loading="lazy">
+            <div class="gallery-label">
+              <span>Deneyim</span>
+              <h3>Konforlu müşteri alanı</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="yorumlar">
+      <div class="container">
+        <span class="eyebrow reveal">Yorumlar</span>
+        <h2 class="section-title reveal">Müşteri memnuniyeti sizi öne çıkarır</h2>
+        <p class="section-copy reveal">Güçlü yorumlar ve yıldızlı değerlendirmeler, yeni müşterilerin size güvenmesini hızlandırır.</p>
+        <div class="review-grid">
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <h3>Gerçekten kaliteli hizmet</h3>
+            <p>Randevu almak çok kolaydı. Gittiğimde salon temizdi, ilgi yüksekti ve sonuç tam istediğim gibi oldu.</p>
+            <div class="review-author">
+              <div class="avatar">AK</div>
+              <div>
+                <strong>Ahmet K.</strong>
+                <div style="color: var(--muted);">Osmaniye Merkez</div>
+              </div>
+            </div>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <h3>Hem hızlı hem profesyonel</h3>
+            <p>WhatsApp üzerinden yazdım, hemen dönüş aldım. Kesim ve sakal tasarımı çok başarılıydı, kesinlikle tavsiye ederim.</p>
+            <div class="review-author">
+              <div class="avatar">MY</div>
+              <div>
+                <strong>Mehmet Y.</strong>
+                <div style="color: var(--muted);">Düzenli müşteri</div>
+              </div>
+            </div>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <h3>Salonun enerjisi çok iyi</h3>
+            <p>Hem merkezi konumu hem de samimi hizmet anlayışıyla memnun kaldım. Yeni gelenlere gönül rahatlığıyla öneriyorum.</p>
+            <div class="review-author">
+              <div class="avatar">SC</div>
+              <div>
+                <strong>Serkan C.</strong>
+                <div style="color: var(--muted);">Yerel müşteri</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="konum">
+      <div class="container info-grid">
+        <article class="map-card reveal">
+          <span class="eyebrow">Harita / Konum</span>
+          <h2 class="section-title">Osmaniye Merkez'de kolay ulaşım</h2>
+          <p>İşletmenizin bulunabilir olması yeni müşteri kazanımını hızlandırır. Harita alanı sayesinde kullanıcı tek dokunuşla yol tarifi alabilir.</p>
+          <div class="map-frame">
+            <iframe
+              title="Prestij Berber Osmaniye Merkez konum haritası"
+              src="https://www.google.com/maps?q=Osmaniye%20Merkez&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </article>
+
+        <article class="cta-card reveal">
+          <span class="eyebrow">Hemen Başlayın</span>
+          <h3>Hemen Randevu Al</h3>
+          <p>Saç kesimi, sakal tasarımı veya bakım hizmeti için bize ulaşın. Tek dokunuşla arayın ya da WhatsApp'tan yazın.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:22px;">
+            <a class="btn btn-primary js-whatsapp" href="#" target="_blank" rel="noreferrer">WhatsApp'tan Yaz</a>
+            <a class="btn btn-secondary js-phone" href="#">Ara</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="iletisim">
+      <div class="container info-grid">
+        <article class="contact-card reveal">
+          <span class="eyebrow">İletişim</span>
+          <h2 class="section-title">Bize hemen ulaşın</h2>
+          <p>Telefon, adres ve çalışma saatleri alanı mobilde hızlı okunacak şekilde tasarlanmıştır.</p>
+          <div class="contact-list">
+            <div class="contact-row">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M6.6 10.8C8.2 13.9 10.1 15.8 13.2 17.4L15.6 15C15.9 14.7 16.3 14.6 16.7 14.7C18 15.1 19.3 15.3 20.7 15.3C21.3 15.3 21.8 15.8 21.8 16.4V20.2C21.8 20.8 21.3 21.3 20.7 21.3C10.7 21.3 2.7 13.3 2.7 3.3C2.7 2.7 3.2 2.2 3.8 2.2H7.6C8.2 2.2 8.7 2.7 8.7 3.3C8.7 4.7 8.9 6 9.3 7.3C9.4 7.7 9.3 8.1 9 8.4L6.6 10.8Z" fill="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Telefon</strong>
+                <span class="js-phone-text" style="color: var(--muted);"></span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21C16 17.4 19 14.5 19 10.8C19 6.9 15.9 4 12 4C8.1 4 5 6.9 5 10.8C5 14.5 8 17.4 12 21Z" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="12" cy="10.8" r="2.4" fill="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Adres</strong>
+                <span class="js-address-text" style="color: var(--muted);"></span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/>
+                  <path d="M12 7V12L15 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Çalışma Saatleri</strong>
+                <span class="js-hours-text" style="color: var(--muted);"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="contact-card reveal">
+          <span class="eyebrow">Öne Çıkanlar</span>
+          <h3>Neden bizi tercih ediyorlar?</h3>
+          <p>Net iletişim, temiz hizmet alanı ve kolay ulaşılabilir konum yapısı sayesinde kullanıcı karar süreci hızlanır.</p>
+          <div class="contact-list">
+            <div class="contact-row">
+              <div class="info-icon">1</div>
+              <div>
+                <strong>Hızlı iletişim</strong>
+                <span style="color: var(--muted);">Telefon ve WhatsApp butonları her zaman görünür.</span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="info-icon">2</div>
+              <div>
+                <strong>Güven veren tasarım</strong>
+                <span style="color: var(--muted);">Modern görünüm, ziyaretçide profesyonel algı oluşturur.</span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="info-icon">3</div>
+              <div>
+                <strong>Mobil öncelikli yapı</strong>
+                <span style="color: var(--muted);">Kullanıcıların büyük kısmı telefondan geldiği için deneyim güçlü tutulur.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <strong>Prestij Berber</strong>
+      <span>Osmaniye Merkez'de modern erkek bakım ve profesyonel berber hizmeti.</span>
+      <span class="js-phone-text"></span>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp js-whatsapp" href="#" target="_blank" rel="noreferrer" aria-label="WhatsApp ile iletişime geç">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M20 11.5C20 16.1944 16.1944 20 11.5 20C10.0216 20 8.63136 19.6222 7.42069 18.958L4 20L5.08952 16.7001C4.39371 15.4782 4 14.0637 4 12.5577C4 7.86327 7.80558 4.05768 12.5 4.05768C17.1944 4.05768 21 7.86327 21 12.5577" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M9.14012 9.7911C9.28607 9.46403 9.44326 9.45762 9.57978 9.45205C9.69144 9.44748 9.81922 9.44785 9.94701 9.44785C10.0748 9.44785 10.2829 9.49479 10.4596 9.68777C10.6362 9.88074 11.1335 10.3644 11.1335 11.3486C11.1335 12.3327 10.4755 13.2867 10.3837 13.4126C10.2918 13.5385 10.1997 13.6786 10.3314 13.9077C10.4632 14.1369 10.9179 14.8778 11.5891 15.4752C12.4535 16.2449 13.1838 16.4815 13.4458 16.5829C13.7078 16.6843 13.8612 16.6684 14.0144 16.5057C14.1675 16.343 14.6436 15.7938 14.8287 15.5337C15.0138 15.2735 15.1989 15.3157 15.4562 15.4125C15.7134 15.5093 17.0885 16.1845 17.3674 16.3235C17.6462 16.4624 17.8313 16.5318 17.9081 16.6554C17.9849 16.779 17.9849 17.3706 17.7394 18.0115C17.4938 18.6524 16.3194 19.2387 15.801 19.2712C15.2826 19.3036 14.8102 19.5029 12.3812 18.5624C9.95221 17.6219 8.36758 15.2487 8.24549 15.0784C8.12341 14.9081 7.26562 13.7652 7.26562 12.5831C7.26562 11.401 7.88362 10.8192 8.10267 10.5852C8.32172 10.3512 8.57691 10.2921 8.72286 10.2921C8.86881 10.2921 9.01476 10.2937 9.14012 9.7911Z" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <div class="sticky-actions" aria-label="Sabit alt işlem barı">
+    <a class="btn btn-secondary js-phone" href="#">Ara</a>
+    <a class="btn btn-primary js-whatsapp" href="#" target="_blank" rel="noreferrer">WhatsApp</a>
+  </div>
+
+  <script>
+    const SITE_CONFIG = {
+      businessName: "Prestij Berber",
+      phoneDisplay: "+90 539 462 97 40",
+      phoneLink: "905394629740",
+      whatsappNumber: "905394629740",
+      address: "Osmaniye Merkez, Osmaniye",
+      hours: "Her gün 09:00 - 22:00",
+      whatsappMessage: "Merhaba, Prestij Berber için randevu almak istiyorum."
+    };
+
+    const phoneHref = `tel:+${SITE_CONFIG.phoneLink}`;
+    const whatsappHref = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(SITE_CONFIG.whatsappMessage)}`;
+
+    document.querySelectorAll(".js-phone").forEach((element) => {
+      element.href = phoneHref;
+    });
+
+    document.querySelectorAll(".js-whatsapp").forEach((element) => {
+      element.href = whatsappHref;
+    });
+
+    document.querySelectorAll(".js-phone-text").forEach((element) => {
+      element.textContent = SITE_CONFIG.phoneDisplay;
+    });
+
+    document.querySelectorAll(".js-address-text").forEach((element) => {
+      element.textContent = SITE_CONFIG.address;
+    });
+
+    document.querySelectorAll(".js-hours-text").forEach((element) => {
+      element.textContent = SITE_CONFIG.hours;
+    });
+
+    const revealElements = document.querySelectorAll(".reveal");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+
+    revealElements.forEach((element) => observer.observe(element));
+  </script>
+</body>
+</html>
